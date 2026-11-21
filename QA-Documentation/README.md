@@ -17,7 +17,7 @@
 | 03-Test-Scenarios | Test-Scenarios.md | 163 scenarios across P/N/B/U/F/I/S/E categories (128 UI + 35 contract-driven) |
 | 04-Test-Cases | Detailed-Test-Cases.md / .csv | 128 detailed test cases, all NOT RUN |
 | 05-Traceability | RTM.csv / RTM-Summary.md | Requirement→scenario→test-case mapping |
-| 06-Requirements | Open-Questions.md | 42 open questions & requirement gaps (11 answered by API Contract v1.0) |
+| 06-Requirements | Open-Questions.md | 35 open questions & requirement gaps (answered ones removed after API Contract v1.0) |
 | 07-Risk-Assessment | QA-Risk-Assessment.md | Risk heat map, priorities, regression set (+ contract-driven additions) |
 | 08-Discovery-Evidence | Discovery-Log.md | 26 pages inspected, dropdowns, assumptions, defect candidates, API contract evidence |
 
@@ -30,7 +30,7 @@
 | M01 Dashboard | Completed | Completed | Completed | Completed | Completed | Ready for Review |
 | M02 Projects | Completed | Completed | Completed | Completed | Completed | Ready for Review |
 | M03 Tasks | Completed | Completed | Completed | Completed | Completed | Ready for Review |
-| M04 Inspections | Completed (UI) | Completed | Completed | Completed | Completed | Ready for Review — round lifecycle pending spec (OQ-013) |
+| M04 Inspections | Completed (UI) | Completed | Completed | Completed | Completed | Ready for Review — round lifecycle documented in contract §11 |
 | M05 Documents & Drawings | Completed (UI) | Completed | Completed | Completed | Completed | Ready for Review — registry columns unknown (OQ-015) |
 | M06 Financial | Completed (UI) | Completed | Completed | Completed | Completed | Ready for Review — approval flows not executed by policy |
 | M07 Owner Account | Completed (UI) | Completed | Completed | Completed | Completed | Ready for Review — figure formulas pending spec (OQ-021) |
@@ -45,12 +45,12 @@
 - 41 user stories · ~171 acceptance criteria
 - 163 test scenarios · 128 detailed test cases (all NOT RUN)
 - Coverage types: Functional 49 · UI 18 · Security 19 · Negative 12 · Integration 22 · Boundary 7 · Error-handling 1 (per-case types in RTM.csv)
-- 42 open questions (11 answered by API Contract v1.0; 5 flagged business-critical ❗)
+- 35 open questions (7 answered by API Contract v1.0 were removed from the register; 5 flagged business-critical ❗)
 - 9 defect candidates logged (5 UI-observed, 4 UI↔contract mismatches)
 
 ## Next Steps for the QA Team
 
-1. Get answers to OQ-001 (login/credentials), OQ-002 (permission matrix), OQ-009/010/013/021 before executing security/financial suites.
+1. Get answers to OQ-009 (remaining task transitions), OQ-020/023 (reversal & refund cascades), OQ-021 (financial formulas) and OQ-037/038 (OTP limits, upload limit) before executing the security/financial suites.
 2. Execute the P0 regression set (25 cases listed in the risk assessment) in the authorized QA environment.
 3. Re-run discovery with engineer-role and (if available) owner-role credentials to close restricted-view gaps.
-4. Request API documentation to enable API/security execution (OQ-035).
+4. Confirm real API base URLs per environment (OQ-042) to enable API/security execution.

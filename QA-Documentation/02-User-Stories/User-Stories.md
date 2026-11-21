@@ -377,7 +377,7 @@ Evidence key adds **[DOCUMENTED]** = defined in API Contract v1.0 but not yet ob
 
 ### US-AUTH-003 — End my session safely
 - **As a** user, **I want to** log out and have my token invalidated, **So that** shared devices cannot reuse my session.
-- Priority: **P0** Evidence: [DOCUMENTED] (closes OQ-029 logout gap).
+- Priority: **P0** Evidence: [DOCUMENTED] (contract §4).
 
 **Acceptance Criteria**
 - AC-AUTH-003-01: Given an active session, When POST /auth/logout, Then 204 is returned and the token is rejected (401) afterwards. [DOCUMENTED]
@@ -395,7 +395,7 @@ Evidence key adds **[DOCUMENTED]** = defined in API Contract v1.0 but not yet ob
 
 ### US-API-002 — Enforce the role permission matrix
 - **As an** administrator, **I want to** rely on documented role permissions, **So that** finance data and administration stay protected.
-- Priority: **P0** Evidence: [DOCUMENTED] (contract §2 matrix; closes OQ-002 for documented cells).
+- Priority: **P0** Evidence: [DOCUMENTED] (contract §2 matrix).
 
 **Acceptance Criteria**
 - AC-API-002-01: Given each role, When performing an operation outside the matrix, Then 403 with the standard error body. [DOCUMENTED]
@@ -413,7 +413,7 @@ Evidence key adds **[DOCUMENTED]** = defined in API Contract v1.0 but not yet ob
 
 ### US-BKP-001 — Manage backups through the API
 - **As an** administrator, **I want to** list and restore backups, **So that** data loss is recoverable with a clear audit trail.
-- Priority: **P2** Evidence: [DOCUMENTED] (contract §5; closes OQ-027 partially).
+- Priority: **P2** Evidence: [DOCUMENTED] (contract §5).
 
 **Acceptance Criteria**
 - AC-BKP-001-01: Given a non-admin session, When GET /backups, Then 403. [DOCUMENTED]

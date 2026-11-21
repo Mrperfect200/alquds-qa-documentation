@@ -62,13 +62,13 @@ Evidence key: OBSERVED / INFERRED / UNKNOWN. Status: Discovered / Partially Disc
 | M11 | Auth & API | F-M11-02 | Forgot password | Generic response; no account enumeration | Any | Request reset | Email | — | Documented | DOCUMENTED | — |
 | M11 | Auth & API | F-M11-03 | Reset password with OTP | OTP + new password | Any | Reset | Email, OTP, newPassword | F-M11-02 | Documented | DOCUMENTED | — |
 | M11 | Auth & API | F-M11-04 | Change password | Requires current password | Authenticated | Change | currentPassword, newPassword | — | Documented | DOCUMENTED | Session invalidation policy TBD |
-| M11 | Auth & API | F-M11-05 | Logout | 204 and token invalidation | Authenticated | Logout | — | — | Documented | DOCUMENTED | Closes logout gap (OQ-029) |
+| M11 | Auth & API | F-M11-05 | Logout | 204 and token invalidation | Authenticated | Logout | — | — | Documented | DOCUMENTED | Contract §4 defines logout |
 | M11 | Auth & API | F-M11-06 | Profile | GET /me with roles and active-task stat | Authenticated | View | — | — | Documented | DOCUMENTED | — |
 | M11 | Auth & API | F-M11-07 | Optimistic locking | version on every mutation; 409 on stale | All writers | Save | version | — | Documented | DOCUMENTED (contract §2) | Standard error body |
-| M11 | Auth & API | F-M11-08 | Role permission matrix | admin/manager/finance/engineer per operation | admin | Configure | — | Members | Documented | DOCUMENTED (contract §2) | Resolves OQ-002 for documented cells |
+| M11 | Auth & API | F-M11-08 | Role permission matrix | admin/manager/finance/engineer per operation | admin | Configure | — | Members | Documented | DOCUMENTED (contract §2) | Contract §2 matrix |
 | M11 | Auth & API | F-M11-09 | Auth rate limiting | 429 on /auth/* bursts | All | — | — | — | Documented | DOCUMENTED (NFR §16) | Thresholds TBD (OQ-037) |
 | M11 | Auth & API | F-M11-10 | Audit history | One history row per mutation | All | — | — | — | Documented | DOCUMENTED (NFR §16) | — |
-| M04 | Inspections | F-M04-03 | Round lifecycle | مسودة → للمراجعة → معتمد / مطلوب تصحيح | manager, engineer | Submit, approve, return | reason | Templates | Documented | DOCUMENTED (contract §11) | Closes OQ-013 |
+| M04 | Inspections | F-M04-03 | Round lifecycle | مسودة → للمراجعة → معتمد / مطلوب تصحيح | manager, engineer | Submit, approve, return | reason | Templates | Documented | DOCUMENTED (contract §11) | Contract §11 lifecycle |
 | M04 | Inspections | F-M04-04 | Reinspection | New round, previous retained | manager | Reinspect | — | Inspections | Documented | DOCUMENTED | — |
 | M04 | Inspections | F-M04-05 | Item responses | مطابق / غير مطابق / لا ينطبق + corrective action | engineer | Answer items | response, note, action, responsible, target, resolved | — | Documented | DOCUMENTED | — |
 | M04 | Inspections | F-M04-06 | Inspection attachments | Upload allowed only in مسودة | engineer | Upload | file | Files | Documented | DOCUMENTED | — |
@@ -82,4 +82,4 @@ Evidence key: OBSERVED / INFERRED / UNKNOWN. Status: Discovered / Partially Disc
 | M03 | Tasks | F-M03-12 | Status transition rules | Pause needs reason; engineer cannot complete; inspection gate; owner confirmation | manager, engineer | Status change | reason | Inspections | Documented | DOCUMENTED (contract §10) | Closes OQ-009/010 |
 | M02 | Projects | F-M02-08 | Creation rules | end>=start; PRJ code; tasksGenerated | manager, admin | Create | — | Templates | Documented | DOCUMENTED (contract §8) | — |
 | M09 | Team & Access | F-M09-04 | Member uniqueness | Display name unique; no password in responses | admin | Add/update | initialPassword | — | Documented | DOCUMENTED (contract §6) | — |
-| M09 | Team & Access | F-M09-05 | Backups API | List/restore; retention 30; admin only | admin | List, restore | version | — | Documented | DOCUMENTED (contract §5) | Closes OQ-027 partially |
+| M09 | Team & Access | F-M09-05 | Backups API | List/restore; retention 30; admin only | admin | List, restore | version | — | Documented | DOCUMENTED (contract §5) | Contract §5 |

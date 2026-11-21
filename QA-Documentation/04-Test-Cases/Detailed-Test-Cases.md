@@ -183,7 +183,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Security |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Closes OQ-029 logout gap |
+| Notes | Contract §4 defines POST /auth/logout |
 
 
 ## API Contract
@@ -240,7 +240,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Security |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Closes OQ-002 for the documented matrix |
+| Notes | Matches contract §2 matrix |
 
 ### TC-API-004 — Verify engineer sees only own tasks/documents and never the owner ledger
 
@@ -297,7 +297,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Functional |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Closes OQ-013 for creation |
+| Notes | Per contract §11 |
 
 ### TC-INS-009 — Verify submitting a fully answered inspection moves it to للمراجعة
 
@@ -369,7 +369,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Functional |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Closes OQ-013 round lifecycle |
+| Notes | Per contract §11 lifecycle |
 
 ### TC-INS-001 — Verify inspections registry empty state
 
@@ -735,7 +735,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Negative |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Closes OQ-020 partially |
+| Notes | Reason rule fixed; cascades still open (OQ-020) |
 
 ### TC-FIN-013 — Verify finance-summary endpoint matches UI cards and owner ledger
 
@@ -1227,7 +1227,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Integration |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Closes OQ-010 |
+| Notes | Per contract §10 rule |
 
 ### TC-TSK-001 — Verify tasks table columns and late badge rendering
 
@@ -1572,7 +1572,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Negative |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Confirms OQ-004 date rule |
+| Notes | Date rule documented; length limits still open (OQ-004) |
 
 ### TC-PRJ-001 — Verify project list cards display code, status, owner, engineer, completion and delivery
 
@@ -1992,7 +1992,7 @@ Total: **128** test cases. All statuses: **NOT RUN**. Evidence: OBSERVED / INFER
 | Test Type | Security |
 | Execution Status | NOT RUN |
 | Evidence | DOCUMENTED (API contract) |
-| Notes | Closes OQ-027 partially |
+| Notes | Per contract §5 |
 
 ### TC-BKP-002 — Verify restore returns a new version and retention keeps up to 30 backups
 

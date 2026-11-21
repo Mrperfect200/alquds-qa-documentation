@@ -113,10 +113,10 @@ Mode: DISCOVERY + TEST DESIGN ONLY. **No business action was executed** (no save
 A new evidence source (`API-CONTRACT.md`, v1.0, based on app 1.1.0) was supplied by the team. It is **documented**, not UI-observed, and is tagged **[DOCUMENTED]** across the package.
 
 **What it adds beyond the UI discovery**
-- Authentication: email+password then 6-digit OTP, token with 24h expiry, forgot/reset/change password, logout (204) — closes the login/logout blind spot (OQ-001/029).
+- Authentication: email+password then 6-digit OTP, token with 24h expiry, forgot/reset/change password, logout (204) — closes the login/logout blind spot (formerly OQ-001/029).
 - Optimistic locking: `version` on every mutation with `409 VERSION_CONFLICT` and a standard error body.
-- Role matrix: admin / manager / finance / engineer per operation (closes OQ-002 for documented cells).
-- Inspection lifecycle: مسودة → للمراجعة → معتمد / مطلوب تصحيح, rounds, reinspect, item responses, draft-only attachments (closes OQ-013).
+- Role matrix: admin / manager / finance / engineer per operation (contract §2 matrix).
+- Inspection lifecycle: مسودة → للمراجعة → معتمد / مطلوب تصحيح, rounds, reinspect, item responses, draft-only attachments (contract §11).
 - Document approval: newer approved revision supersedes the prior one as مستبدل; upload 15 MB with a blocked-extension list; file download endpoint.
 - Finance rules: reversal requires a reason (معكوس), finance-summary fields, charge credit notes, receipt reverse/refund.
 - Task rules: pause requires a reason; engineers cannot complete directly; inspection gate; owner confirmation for drawing issuance.

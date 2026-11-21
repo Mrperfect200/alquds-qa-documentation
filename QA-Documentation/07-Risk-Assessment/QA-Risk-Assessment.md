@@ -40,11 +40,10 @@ Risk scoring: Impact × Likelihood (H/M/L). Priorities drive test-order planning
 - Justification: minor UI impact, no data risk.
 
 ## Top Risks Requiring Clarification Before Test Execution
-1. Status transition matrix (tasks/projects) undefined → blocks negative workflow tests (OQ-009/005).
+1. Remaining status transitions (reopen مكتملة, reactivate ملغاة/متوقفة) still undefined → limits negative workflow tests (OQ-009, OQ-005).
 2. Financial figure formulas undefined (overdue, owner due) → blocks verification of the most critical numbers (OQ-021).
-3. Permission matrix undefined → blocks all negative-access tests (OQ-002).
-4. Inspection round lifecycle undefined → blocks quality-gate tests (OQ-013).
-5. No login/logout discovered → session/security suite cannot start without credentials (OQ-001, OQ-029).
+3. Reversal/refund cascades to owner claims and allocations undefined (OQ-020, OQ-023).
+4. Real API base URLs and role credentials for the test environment not supplied (OQ-042).
 
 ## Recommended Regression Set (P0-heavy, ~25 cases)
 TC-PRJ-005, TC-PRJ-006, TC-PRJ-009, TC-TSK-002, TC-TSK-009, TC-TSK-010, TC-INS-002, TC-FIN-001, TC-FIN-002, TC-FIN-003, TC-FIN-004, TC-FIN-006, TC-FIN-010, TC-OWN-001, TC-OWN-004, TC-OWN-005, TC-OWN-010, TC-TM-002, TC-TM-006, TC-PRJ-014, TC-TSK-018, TC-UI-007, TC-TSK-015, TC-FIN-011, TC-OWN-006.
