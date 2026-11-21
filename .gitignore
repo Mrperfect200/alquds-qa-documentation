@@ -1,0 +1,11 @@
+# OS / editor noise
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Browser exploration artifacts
+.playwright-mcp/
+*.png
+
+# Node
+node_modules/
